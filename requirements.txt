@@ -1,0 +1,5 @@
+requests
+selenium
+pytest
+allure-pytest
+python-dotenv
